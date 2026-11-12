@@ -34,3 +34,7 @@ print("final payable amount:", final_amount)
 #ticket
 print("-"*7,"indian railway ticket", '-'*7)
 print("passenger name:",)
+
+
+import keyword
+print(keyword.kwlist)
